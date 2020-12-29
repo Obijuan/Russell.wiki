@@ -1,6 +1,7 @@
 # Contenido
 
-* [Descripción](#descripci%C3%B3n)
+* [Descripción](#descripci%C3%B3n)  
+* [Circuito constante 0](#circuito-constante-0)  
 
 ## Descripción
 
