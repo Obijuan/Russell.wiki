@@ -53,4 +53,11 @@ assign q = 1'b0;
 assign q = 1'b1;
 ```
 
+* Ejemplo de prueba en la placa Alhambra II:
+
+(Dibujo)
+
+## Colecciones
+
+* [iceK](https://github.com/FPGAwars/iceK): Definición de las constantes 0 y 1. Ejemplos de los circuitos constantes
 
