@@ -25,9 +25,11 @@ Cimientos de los circuitos digitales en FPGAs libres
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
 
-* **Implementación en verilog**:
+* **Implementación en verilog**: (en bloque de icestudio)
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0-verilog.png)
+
+* **Código verilog**
 
 ```verilog
 assign q = 1'b0;
