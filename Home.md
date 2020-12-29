@@ -23,12 +23,21 @@ Cimientos de los circuitos digitales en FPGAs libres
 * **Notación formal**: 0
 * **Representación gráfica del circuito**:
 
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
+
+* **Implementación en verilog**:
+
 (Dibujo)
 
-* **Implementación en verilog**
+```verilog
+```
 
 ## Circuito constante 1
 
-![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
+* **Descripción**: Circuito que saca 1 a su salida, todo el tiempo
+* **Notación formal**: 1
+* **Representación gráfica del circuito**:
 
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1.png)
 
+* **Implementación en verilog**:
