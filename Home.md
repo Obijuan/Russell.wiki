@@ -53,9 +53,9 @@ assign q = 1'b0;
 assign q = 1'b1;
 ```
 
-* Ejemplo de prueba en la placa Alhambra II:
+* Pruebas en la placa Alhambra II:
 
-(Dibujo)
+(Foto)
 
 ## Colecciones
 
