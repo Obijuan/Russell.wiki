@@ -1,3 +1,9 @@
+# Contenido
+
+* [Descripción]()
+
+## Descripción
+
 * **Regla**: Los circuitos constantes, 0 y 1, son **circuitos válidos**
 
 ## Circuito constante 0
