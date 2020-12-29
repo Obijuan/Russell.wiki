@@ -13,7 +13,7 @@
 
 * **Descripción**: Circuito que saca 0 a su salida, todo el tiempo
 * **Notación formal**: 0
-* **Representación gráfica del circuito**:
+* **Representación gráfica del circuito**: (Con salida al LED7)
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
 
@@ -31,7 +31,7 @@ assign q = 1'b0;
 
 * **Descripción**: Circuito que saca 1 a su salida, todo el tiempo
 * **Notación formal**: 1
-* **Representación gráfica del circuito**:
+* **Representación gráfica del circuito**: (Con salida al LED7)
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1.png)
 
@@ -45,7 +45,7 @@ assign q = 1'b0;
 assign q = 1'b1;
 ```
 
-* Pruebas en la placa **Alhambra II**. Circuito: [02-bit-1.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/02-bit-1.ice)
+* Pruebas en la placa **Alhambra II**. Circuito: [02-bit-1.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/02-bit-1.ice). Se enciende el **LED 7**
 
 (Foto)
 
