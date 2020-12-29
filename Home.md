@@ -53,7 +53,7 @@ assign q = 1'b0;
 assign q = 1'b1;
 ```
 
-* Pruebas en la placa Alhambra II:
+* Pruebas en la placa **Alhambra II**. Circuito: [02-bit-1.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/02-bit-1.ice)
 
 (Foto)
 
