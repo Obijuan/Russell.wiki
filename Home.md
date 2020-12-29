@@ -3,8 +3,7 @@ Cimientos de los circuitos digitales en FPGAs libres
 # Introducción
 
 * Asunciones iniciales
-  * Todos los circuitos tienen al menos una salida, que irá conectada a un pin de físico. O dicho de otro modo: si no hay al menos una salida hacia el exterior, no se considera que es un circuito útil
-
+  * Todos los circuitos tienen al menos **una salida**, que irá conectada a un **pin físico** de la FPGA. O dicho de otro modo: si no hay al menos una salida hacia el exterior, no se considera que es un circuito útil
 
 * Alfabeto:
   * Constantes: 0,1  
