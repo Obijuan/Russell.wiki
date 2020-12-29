@@ -3,11 +3,11 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito constante 0](#circuito-constante-0)  
 * [Circuito constante 1](#circuito-constante-1)  
-* [Colecciones](#colecciones)  
 
 ## Descripción
 
 * **Regla**: Los circuitos constantes, 0 y 1, son **circuitos válidos**
+* **Colección**: [iceK](https://github.com/FPGAwars/iceK): Definición de las constantes 0 y 1. Ejemplos de los circuitos constantes
 
 ## Circuito constante 0
 
@@ -49,7 +49,6 @@ assign q = 1'b1;
 
 (Foto)
 
-## Colecciones
 
-* [iceK](https://github.com/FPGAwars/iceK): Definición de las constantes 0 y 1. Ejemplos de los circuitos constantes
+
 
