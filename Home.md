@@ -45,7 +45,7 @@ assign q = 1'b0;
 
 * **Implementación en verilog**: (en bloque de icestudio)
 
-![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0-verilog.png)
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1-verilog.png)
 
 * **Código verilog**
 
