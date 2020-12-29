@@ -30,6 +30,7 @@ Cimientos de los circuitos digitales en FPGAs libres
 (Dibujo)
 
 ```verilog
+assign q = 1'b0;
 ```
 
 ## Circuito constante 1
