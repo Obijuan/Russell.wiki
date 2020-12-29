@@ -15,5 +15,17 @@ Cimientos de los circuitos digitales en FPGAs libres
 
 # Regla K: Circuitos constantes
 
+* **Regla**: Los circuitos constantes, 0 y 1, son **circuitos válidos**
+
+## Circuito constante 0
+
+* **Descripción**: Circuito que saca 0 a su salida, todo el tiempo
+* **Notación formal**: 0
+* **Representación gráfica del circuito**:
+
+(Dibujo)
+
+* **Implementación en verilog**
+
+
 * Circuito 1
-* Circuito 0
