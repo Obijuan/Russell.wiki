@@ -27,5 +27,8 @@ Cimientos de los circuitos digitales en FPGAs libres
 
 * **Implementación en verilog**
 
+## Circuito constante 1
 
-* Circuito 1
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
+
+
