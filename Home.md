@@ -13,5 +13,6 @@ Cimientos de los circuitos digitales en FPGAs libres
   * Operador OR: V
   * Variables de circuito: φ, ψ
 
-# Regla K: Circuitos constantes
+# Reglas de construcción de circuitos
 
+* [Regla K: Circuitos constantes](https://github.com/Obijuan/Russell/wiki/Regla-K:-Circuitos-constantes)
