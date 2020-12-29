@@ -15,6 +15,10 @@ Cimientos de los circuitos digitales en FPGAs libres
 
 # Reglas de construcción de circuitos
 
+Los circuitos **sólo** se podrán construir siguiendo **las reglas de construcción**. Si no se cumplen estas reglas, diremos que el **circuito NO es válido**. En caso de que su construcción **cumpla** estas reglas, diremos que es un **circuito válido**
+
+Si seguimos estas reglas, tenemos garantizado que serán **circuitos síncronos correctos**
+
 * [Regla K: Circuitos constantes](https://github.com/Obijuan/Russell/wiki/Regla-K:-Circuitos-constantes)  
 * Regla I: Entradas. Los circuitos formados por la entrada y un cable son circuitos correctos. El cable se conecta a un pin de salida o a la entrada de otro circuito. Ej. Circuito cable que une entrada con salida
 * Regla NOT: Si φ es un circuito válido, entonces φ¬ es un circuito válido: Si a la salida de un circuito añadimos una puerta NOT, el circuito resultante es válido
