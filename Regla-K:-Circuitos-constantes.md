@@ -73,12 +73,13 @@ Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar
 
 * **Implementación en verilog**: (en bloque de icestudio)
 
-![]()
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-k-verilog.png)
 
 * **Código verilog**
 
 ```verilog
-
+localparam VALUE = 1;
+assign k = VALUE;
 ```
 * **Circuito de pruebas**: Al cargarlo en la FPGA se saca un 1 por el pin LED7, lo que hace que el **LED 7** esté **encendido** todo el rato. Este valor 1 se ha introducido como un **parámetro** del **circuito k**. **Fichero**: [03-generic-bit.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/03-generic-bit.ice)
 
