@@ -31,6 +31,9 @@ assign q = 1'b0;
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
 
+Este es el resultado al probarlo en la placa **Alhambra II**:
+
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0-2.png)
 
 ## Circuito constante 1
 
