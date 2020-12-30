@@ -15,7 +15,7 @@
 * **Notación formal**: 0
 * **Representación gráfica del circuito**: (Con salida al LED7)
 
-![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0-1.png)
 
 * **Implementación en verilog**: (en bloque de icestudio)
 
@@ -26,6 +26,12 @@
 ```verilog
 assign q = 1'b0;
 ```
+
+* **Circuito de pruebas**:
+
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
+
+
 
 ## Circuito constante 1
 
