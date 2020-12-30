@@ -3,7 +3,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito constante 0](#circuito-constante-0)  
 * [Circuito constante 1](#circuito-constante-1)  
-* [Circuito contastante k](#circuito-constante-k)  
+* [Circuito constante k](#circuito-constante-k)  
 
 ## Descripción
 
