@@ -39,9 +39,9 @@ Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar
 
 * **Descripción**: Circuito que saca 1 a su salida, todo el tiempo
 * **Notación formal**: 1
-* **Representación gráfica del circuito**: (Con salida al LED7)
+* **Representación gráfica del circuito**:
 
-![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1.png)
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1-1.png)
 
 * **Implementación en verilog**: (en bloque de icestudio)
 
@@ -53,7 +53,12 @@ Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar
 assign q = 1'b1;
 ```
 
-* Pruebas en la placa **Alhambra II**. Circuito: [02-bit-1.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/02-bit-1.ice). Se enciende el **LED 7**
+* **Circuito de pruebas**: Al cargarlo en la FPGA se saca un 1 por el pin LED7, lo que hace que el **LED 7** esté **encendido** todo el rato. 
+**Fichero**: [02-bit-1.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/02-bit-1.ice)
+
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1.png)
+
+Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar **encendido**  
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1-02.png)
 
