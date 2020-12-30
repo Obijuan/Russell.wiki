@@ -13,7 +13,7 @@
 
 * **Descripción**: Circuito que saca 0 a su salida, todo el tiempo
 * **Notación formal**: 0
-* **Representación gráfica del circuito**: (Con salida al LED7)
+* **Representación gráfica del circuito**:
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0-1.png)
 
