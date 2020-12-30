@@ -69,7 +69,7 @@ Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar
 * **Notación formal**: k
 * **Representación gráfica del circuito**:
 
-![]()
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-k-1.png)
 
 * **Implementación en verilog**: (en bloque de icestudio)
 
