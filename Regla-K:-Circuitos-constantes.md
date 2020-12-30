@@ -47,7 +47,8 @@ assign q = 1'b1;
 
 * Pruebas en la placa **Alhambra II**. Circuito: [02-bit-1.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/02-bit-1.ice). Se enciende el **LED 7**
 
-(Foto)
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1-02.png)
+
 
 
 
