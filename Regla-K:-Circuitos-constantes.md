@@ -65,7 +65,7 @@ Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar
 
 ## Circuito constante k
 
-* **Descripción**: Circuito que la constante binaria k (0/1) por su salida, todo el tiempo
+* **Descripción**: Circuito que saca la **constante binaria k** (0/1) por su salida, todo el tiempo
 * **Notación formal**: k
 * **Representación gráfica del circuito**:
 
