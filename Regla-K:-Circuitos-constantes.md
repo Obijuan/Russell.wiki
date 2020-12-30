@@ -27,12 +27,13 @@
 assign q = 1'b0;
 ```
 
-* **Circuito de pruebas**: Al cargarlo en la FPGA se saca un 0 por el pin LED7, lo que hace que el **LED 7** esté **apagado** todo el rato
+* **Circuito de pruebas**: Al cargarlo en la FPGA se saca un 0 por el pin LED7, lo que hace que el **LED 7** esté **apagado** todo el rato  
 
+(**Fichero**: [01-bit-0.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/01-bit-0.ice))
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
 
-Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar apagado
-(**Fichero**: [01-bit-0.ice](https://github.com/FPGAwars/iceK/raw/main/examples/TESTs/bits/Alhambra-II/01-bit-0.ice))
+Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar apagado  
+
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0-2.png)
 
 ## Circuito constante 1
