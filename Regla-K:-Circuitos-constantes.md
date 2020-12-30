@@ -6,7 +6,7 @@
 
 ## Descripción
 
-* **Regla**: Los circuitos constantes, 0 y 1, son **circuitos válidos**
+* **Regla K**: Los circuitos constantes, 0 y 1, son **circuitos válidos**
 * **Colección**: [iceK](https://github.com/FPGAwars/iceK): Definición de las constantes 0 y 1. Ejemplos de los circuitos constantes
 
 ## Circuito constante 0
