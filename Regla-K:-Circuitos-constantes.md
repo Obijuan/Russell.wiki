@@ -27,7 +27,7 @@
 assign q = 1'b0;
 ```
 
-* **Circuito de pruebas**: Al cargarlo en la FPGA hace que el LED 7 esté apagado todo el rato
+* **Circuito de pruebas**: Al cargarlo en la FPGA se saca un 0 por el pin LED7, lo que hace que el **LED 7** esté **apagado** todo el rato
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-0.png)
 
