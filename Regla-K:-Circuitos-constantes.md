@@ -62,7 +62,23 @@ Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-K/circuit-1-02.png)
 
+## Circuito constante k
 
+* **Descripción**: Circuito que la constante binaria k (0/1) por su salida, todo el tiempo
+* **Notación formal**: k
+* **Representación gráfica del circuito**:
+
+![]()
+
+* **Implementación en verilog**: (en bloque de icestudio)
+
+![]()
+
+* **Código verilog**
+
+```verilog
+
+```
 
 
 
