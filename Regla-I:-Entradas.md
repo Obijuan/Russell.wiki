@@ -1,6 +1,7 @@
 # Contenido
 
 * [Descripción](#descripci%C3%B3n)  
+* [Circuito de entrada](#circuito-de-entrada)  
 
 ## Descripción
 
