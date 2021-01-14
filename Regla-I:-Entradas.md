@@ -15,9 +15,14 @@
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-I/circuit-I-1.png)
 
-* **Circuito de pruebas**: 
+* **Circuito de pruebas**: Al cargarlo en la FPGA se saca por el **LED0** el estado del pulsador **SW1**. Por tanto, se controla el estado del LED0 con el pulsador 
+**Fichero**: [id.ice](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-I/Examples/id.ice)
 
-Este es el resultado al probarlo en la placa **Alhambra II**: El LED7 debe estar apagado  
+Esta es la descripción del **escenario de pruebas**:
+
+(Dibujo)
+
+En este **vídeo** se muestra el funcionamiento al probarlo en la placa **Alhambra II**: 
 
 ![]()
 
