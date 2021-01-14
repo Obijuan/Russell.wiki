@@ -20,7 +20,7 @@
 
 Esta es la descripción del **escenario de pruebas**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-I/circuit-I-2.png)
 
 En este **vídeo** se muestra el funcionamiento al probarlo en la placa **Alhambra II**: 
 
