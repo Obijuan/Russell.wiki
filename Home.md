@@ -20,7 +20,7 @@ Los circuitos **sólo** se podrán construir siguiendo **las reglas de construcc
 Si seguimos estas reglas, tenemos garantizado que serán **circuitos síncronos correctos**
 
 * [Regla K: Circuitos constantes](https://github.com/Obijuan/Russell/wiki/Regla-K:-Circuitos-constantes)  
-* Regla I: Entradas. Los circuitos formados por la entrada y un cable son circuitos correctos. El cable se conecta a un pin de salida o a la entrada de otro circuito. Ej. Circuito cable que une entrada con salida
+* [Regla I: Entradas](https://github.com/Obijuan/Russell/wiki/Regla-I:-Entradas)
 * Regla NOT: Si φ es un circuito válido, entonces φ¬ es un circuito válido: Si a la salida de un circuito añadimos una puerta NOT, el circuito resultante es válido
 * Regla AND: Si φ y ψ son circuitos válidos, entonces el circuito φψ⋀ es válido. Si combinamos las salidas de dos circuitos válidos mediante una puerta AND, el circuito resultante es válido
 * Regla OR: Si φ y ψ son circuitos válidos, entonces el circuito φψV es válido. Si combinamos las salidas de dos circuitos válicos mediante una puerta OR, el circuito resultatante es válido
