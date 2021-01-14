@@ -18,6 +18,8 @@
 * **Circuito de pruebas**: Al cargarlo en la FPGA se saca por el **LED0** el estado del pulsador **SW1**. Por tanto, se controla el estado del LED0 con el pulsador 
 **Fichero**: [id.ice](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-I/Examples/id.ice)
 
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-I/circuit-I-3.png)
+
 Esta es la descripción del **escenario de pruebas**:
 
 ![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-I/circuit-I-2.png)
