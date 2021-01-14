@@ -24,7 +24,6 @@ Esta es la descripción del **escenario de pruebas**:
 
 En este **vídeo** se muestra el funcionamiento al probarlo en la placa **Alhambra II**: 
 
-![]()
-
+[![Click to see the youtube video](http://img.youtube.com/vi/niijdfJVsQk/0.jpg)](https://www.youtube.com/watch?v=niijdfJVsQk)
 
 
