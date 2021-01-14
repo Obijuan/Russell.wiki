@@ -13,7 +13,7 @@
 * **Notación formal**: I
 * **Representación gráfica del circuito**:
 
-![]()
+![](https://github.com/Obijuan/Russell/raw/main/wiki/Rule-I/circuit-I-1.png)
 
 * **Circuito de pruebas**: 
 
