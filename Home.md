@@ -11,6 +11,7 @@ Cimientos de los circuitos digitales en FPGAs libres
   * Operador NOT: ¬
   * Opeardor AND: ⋀
   * Operador OR: V
+  * Biestable D: D
   * Variables de circuito: φ, ψ
 
 # Reglas de construcción de circuitos
